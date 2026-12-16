@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AD Mola indirme sayfası</title>
+<meta name="claude:search" content="AD Mola uygulamasının Türkçe tanıtım ve indirme sayfası. Araç ekranından alınan görüntülerle televizyon, bölünmüş ekran, sesli asistan ve hız kadranı özelliklerini anlatır. Koyu, araç ekranı havasında bir açılış sayfasıdır.">
+<link rel="icon" href="img/ikon.jpg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira:ital,wght@0,500;0,800;1,800&family=Figtree:wght@400;600;700&display=swap">
+<style>
+/* Tek tema: gece sürüşü. Düzen: büyük ekran görüntüleri, aralarında kısa anlatım. */
+:root{
+  color-scheme:dark;
+  --gece:#070b17; --panel:#101a30; --cizgi:#223354;
+  --yazi:#eaf2ff; --soluk:#9fb0cd;
+  --turkuaz:#22e0c3; --mavi:#3b7dff; --amber:#ffc23d;
+  --baslik:'Saira','Arial Black',sans-serif; --govde:'Figtree',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--gece);color:var(--yazi);font:400 17px/1.6 var(--govde)}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--turkuaz)}
+a:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.sar{width:min(1080px,100% - 32px);margin-inline:auto}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0}
+.marka{display:flex;align-items:center;gap:12px;font:800 22px var(--baslik)}
+.marka img{width:44px;border-radius:11px}
+header a{font-weight:700;text-decoration:none}
+h1{font:italic 800 clamp(2.3rem,7.4vw,4.9rem)/1.02 var(--baslik);text-wrap:balance;margin:28px 0 18px}
+h1 span{color:var(--turkuaz)}
+h2{font:800 clamp(1.6rem,4vw,2.4rem)/1.15 var(--baslik);text-wrap:balance;margin-bottom:12px}
+h3{font:800 1.15rem var(--baslik);margin-bottom:4px}
+.giris{max-width:56ch;color:var(--soluk);font-size:1.12rem}
+.dugmeler{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0}
+.dugme{display:inline-block;padding:15px 26px;border-radius:999px;font:800 1.02rem var(--baslik);text-decoration:none;border:2px solid var(--cizgi);color:var(--yazi)}
+.dugme.ana{background:linear-gradient(100deg,var(--turkuaz),var(--mavi));border-color:transparent;color:#03101c}
+.dugme.bekliyor{background:var(--panel);border:2px dashed var(--cizgi);color:var(--soluk)}
+.ekran{border-radius:18px;border:1px solid var(--cizgi);box-shadow:0 24px 70px -30px rgba(59,125,255,.55);width:100%}
+.serit{height:4px;margin:56px 0;background:repeating-linear-gradient(90deg,var(--amber) 0 34px,transparent 34px 62px);opacity:.55}
+.ikili{display:grid;grid-template-columns:1.35fr 1fr;gap:36px;align-items:center;margin-bottom:56px}
+.ikili:nth-of-type(even) figure{order:2}
+.ikili p{color:var(--soluk)}
+.liste{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:26px 32px;list-style:none;margin-top:24px}
+.liste li{border-top:2px solid var(--cizgi);padding-top:14px}
+.liste p{color:var(--soluk)}
+.indir{background:var(--panel);border:1px solid var(--cizgi);border-radius:24px;padding:clamp(20px,5vw,44px)}
+.indir ol{margin:18px 0 0 22px;max-width:62ch}
+.indir li{margin-bottom:8px}
+.uyari{border-left:4px solid var(--amber);padding:4px 0 4px 18px;margin-top:18px;max-width:68ch;color:var(--soluk)}
+.uyari strong{color:var(--yazi)}
+footer{color:var(--soluk);padding:44px 0 60px;font-size:.95rem}
+@media (max-width:760px){.ikili{grid-template-columns:1fr;gap:16px}.ikili:nth-of-type(even) figure{order:0}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="sar">
+  <header>
+    <div class="marka"><img src="img/ikon.jpg" alt="">AD Mola</div>
+    <a href="#indir">İndir</a>
+  </header>
+
+  <main>
+    <h1>Araç ekranınızda <span>yeni Mola</span></h1>
+    <p class="giris">Televizyon, YouTube, müzik, radyo, sesli asistan ve hız kadranları tek ekranda. Ali Demiralay'ın yenilenen arayüzle paylaştığı ücretsiz Android Auto uygulaması.</p>
+    <div class="dugmeler">
+      <a class="dugme ana" href="#indir">Mola'yı indir</a>
+      <a class="dugme" href="#ekranlar">Ekranları gör</a>
+    </div>
+    <img class="ekran" src="img/home.jpg" width="1280" height="774" alt="Mola ana ekranı: bölünmüş ekran, TV, YouTube, YT Müzik, telefonu kullan ve ekran yansıtma kutuları">
+
+    <div class="serit" aria-hidden="true"></div>
+
+    <section id="ekranlar">
+      <div class="ikili">
+        <figure><img class="ekran" src="img/kadran.jpg" width="1280" height="762" alt="Renkli analog hız kadranı, mesafe, süre, ortalama ve en yüksek hız"></figure>
+        <div>
+          <h2>Yolculuğunuz kadranda</h2>
+          <p>Hız, mesafe, süre, ortalama ve en yüksek hız bir arada. Hız GPS ile ölçüldüğü için göstergeye biraz gecikmeli yansıyabilir.</p>
+        </div>
+      </div>
+      <div class="ikili">
+        <figure><img class="ekran" src="img/dijital.jpg" width="1280" height="794" alt="Büyük rakamlı dijital hız göstergesi ve molaya kalan süre"></figure>
+        <div>
+          <h2>Büyük rakamlı dijital görünüm</h2>
+          <p>Tek bakışta okunan hız ve bir sonraki molaya kalan süre. Sürüş uyarıları ve asistanın esprili hatırlatmaları da yanınızda.</p>
+        </div>
+      </div>
+      <div class="ikili">
+        <figure><img class="ekran" src="img/harita.jpg" width="1280" height="794" alt="MolaDrive ekranı: yol çizimi, anlık hız, yolculuk süresi ve müzik kontrolü"></figure>
+        <div>
+          <h2>MolaDrive</h2>
+          <p>Yol animasyonu üzerinde anlık hız, yolculuk bilgisi ve müzik kontrolü. İsteğe bağlıdır; belleği düşük cihazlarda kapalı tutmanız daha iyi olur.</p>
+        </div>
+      </div>
+      <div class="ikili">
+        <figure><img class="ekran" src="img/logo.jpg" width="1280" height="774" alt="Mola açılış animasyonu"></figure>
+        <div>
+          <h2>Açılışından ayarlarına sizin</h2>
+          <p>Üç tema, kapatılabilen giriş animasyonu ve her araç ekranına göre ayarlanabilen ölçekler.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Başka neler var</h2>
+      <ul class="liste">
+        <li><h3>Bölünmüş ekran</h3><p>Televizyon ve harita yan yana. Bölmeleri istediğiniz gibi büyütüp küçültün.</p></li>
+        <li><h3>Sesli asistan</h3><p>"Show TV'yi aç", "En yakın hastaneye rota oluştur" deyin. Direksiyon tuşuna da atanabilir.</p></li>
+        <li><h3>Video kalitesi seçimi</h3><p>Desteklenen yayınlarda kaliteyi düşürüp mobil veriden tasarruf edin.</p></li>
+        <li><h3>Ezan vakitleri</h3><p>20 dakika önceden bildirim; en yakın cami veya dinlenme tesisine rota.</p></li>
+        <li><h3>Arabamı bul</h3><p>Araçtan indiğiniz konum kaydedilir, telefonunuzdan görebilirsiniz.</p></li>
+        <li><h3>Ekran yansıtma ve medya</h3><p>Telefon ekranını gösterin; cihazınızdaki şarkı ve videolar sıralı listelenir.</p></li>
+      </ul>
+    </section>
+
+    <div class="serit" aria-hidden="true"></div>
+
+    <section class="indir" id="indir">
+      <h2>Mola'yı indirin</h2>
+      <p>Uygulama ücretsizdir ve APK dosyası olarak dağıtılır. Play Store'da yer almaz.</p>
+      <div class="dugmeler">
+        <a class="dugme bekliyor" id="apk" aria-disabled="true">İndirme bağlantısı yakında</a>
+        <a class="dugme" id="telegram" hidden>Telegram grubuna katıl</a>
+      </div>
+      <ol>
+        <li>APK dosyasını telefonunuza indirin.</li>
+        <li>Telefon sorarsa bu kaynaktan uygulama yüklemeye izin verin.</li>
+        <li>Dosyayı açıp yükleyin. Xiaomi (HyperOS) gibi bazı cihazlarda kurulum sorunu yaşanabiliyor.</li>
+      </ol>
+      <p class="uyari"><strong>Sürüşte video izlemeyin.</strong> Video ve televizyonu yalnızca park halinde, örneğin aracınızı şarj ederken kullanın.</p>
+      <p class="uyari"><strong>Güvenlik.</strong> Bölünmüş ekran ve telefon uygulamaları için verilen yetki, telefonunuzun güvenliğini bir ölçüde zayıflatır. Tanımadığınız bir cihazın bağlantı isteğini kabul etmeyin. Geliştiricinin açıklamasına göre, Gemini API anahtarı girerseniz asistanla konuşmalarınız yapay zekaya gönderilir; bunun dışında veri paylaşılmaz.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Anlatımın tamamı YouTube'da <strong>Ali Demiralay</strong> kanalında. Fermata Auto temel alınarak yapay zeka yardımıyla geliştirildi.</p>
+  </footer>
+</div>
+<script>
+// Bağlantıları buraya yazın (tırnakların arasına).
+const APK_LINKI = 'https://github.com/moris545454/mola-apk/releases/latest/download/mola-asistan.apk';
+const TELEGRAM_LINKI = '';
+if (APK_LINKI) {
+  const a = document.getElementById('apk');
+  a.href = APK_LINKI; a.textContent = 'APK dosyasını indir (339 MB)';
+  a.classList.replace('bekliyor', 'ana'); a.removeAttribute('aria-disabled');
+  a.target = '_blank'; a.rel = 'noopener';
+}
+if (TELEGRAM_LINKI) {
+  const t = document.getElementById('telegram');
+  t.href = TELEGRAM_LINKI; t.hidden = false; t.target = '_blank'; t.rel = 'noopener';
+}
+</script>
+</body>
+</html>
